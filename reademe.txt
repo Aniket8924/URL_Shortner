@@ -1,0 +1,14 @@
+some random urls 
+->https://support.google.com/websearch/answer/118238?hl=en&co=GENIE.Platform%3DDesktop\
+
+flow samajte hai->
+1.params se shortId nikalna hai 
+2.model me serach parameter lagayenge as findOneAndUpdate method ka use karaenge kaise ese->
+process.....
+       {shortID},{
+        $push:{
+            timestamp:{
+                viewHistory:date.now()
+            }
+        }
+       }
